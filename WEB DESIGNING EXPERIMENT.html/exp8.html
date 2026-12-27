@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment-Flexbox Student Portfolio Card</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+}
+    h2{
+        text-align: center;
+        color: #333;
+        margin-bottom: 30px;
+    }
+    .container{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .card{
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        width: 250px;
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+    .card:hover{
+        transform: translateY(-10px);
+    }
+    .avatar{
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        background-color: #ddd;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 24px;
+        color: #555;
+    }
+    .name{
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .detail{
+        font-size: 16px;
+        color: #666;
+        margin-bottom: 5px;
+    }
+</style>
+</head>
+<body>
+    <h2>Student Portfolio</h2>
+    <div class="container">
+        <div class="card">
+            <div class="avatar">JK</div>
+            <div class="name">Jeet Kumar</div>
+            <div class="detail">B.Tech-CSE</div>
+            <div class="detail">Roll No: 21CS1007</div>
+            <div class="detail">1st Year</div>
+        </div>
+        <div class="card">
+            <div class="avatar">AR</div>
+            <div class="name">Asha Rani</div>
+            <div class="detail">B.Tech-IT</div>
+            <div class="detail">Roll No: 21IT1012</div>
+            <div class="detail">1st Year</div>
+        </div>
+        <div class="card">
+            <div class="avatar">RK</div>
+            <div class="name">Rohit Kumar</div>
+            <div class="detail">B.Tech-ECE</div>
+            <div class="detail">Roll No: 21ECE1009</div>
+            <div class="detail">1st Year</div>
+        </div>
+    </div>
+</body>
+</html>
+<h3>
+        <div style="text-align: right;">
+    <b>Name:</b> Aryan Singh
+    <br><br>
+    <b>Admission No.:</b> 2026B01011077
+    <br><br>   
+
+</div>
+
+    </h3>
