@@ -1,0 +1,120 @@
+
+/* Body Styling */
+body {
+    background-color: #fff3e0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+    font-family: Georgia, serif;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Main Heading */
+.menu-heading {
+    text-align: center;
+    color: navy;
+    font-size: 32px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #777777;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Menu Container */
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 25px;
+}
+
+/* Food Cards */
+.item {
+    background-color: white;
+    border: 2px solid #ed982b;
+    border-radius: 15px;
+    width: 230px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 10px #d6b99b;
+    transition: 0.3s;
+}
+
+/* Food Images */
+.item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Hover Effect */
+.item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 15px #bba080;
+}
+
+/* Product Name */
+.item h3 {
+    color: darkgreen;
+    font-size: 25px;
+    font-family: Georgia, serif;
+}
+
+/* Product Description */
+.item p {
+    color: gray;
+    font-size: 15px;
+    font-style: italic;
+}
+
+/* Product Price */
+.price {
+    color: #e63946;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Footer Styling */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+footer h3 {
+    font-size: 22px;
+    font-family: Georgia, serif;
+}
+
+footer p {
+    font-size: 15px;
+}
